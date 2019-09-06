@@ -10,6 +10,7 @@ The base url for all endpoints is
 * `id (string)` the mongodb id of the object to retrieve (overridden by query)
 
 **Returns**
+* `200`
 * A single target in json format with all fields populated
 ### /[targets, galleries, contents, files]
 **Query params**
@@ -21,5 +22,23 @@ The base url for all endpoints is
 * Array of target/s or object with an array as its single element
 ## POST
 ### /target
+**Body**
+* `name (string)` The name of the target to create
+* `gallery (string)` The mongodb id of the gallery to attach it to
 
-TODO
+**Returns**
+* `201`
+### /gallery
+**Body**
+* `name (string)` Name of the gallery to create
+
+**Returns**
+* `201`
+### /content
+**Body**
+* `galleries (string, string[])` Ids of the galleries to attach it to
+* `file (string)` Id of the file to attach to
+* `desc (string)` Description / footnote
+
+**Returns**
+* `201`
