@@ -2,7 +2,7 @@
 The base url for all endpoints is
 `/api/v1`
 ## GET
-### /target/:id
+### /[target, gallery, content, file]/:id
 **Url params**
 * `id` the mongodb id of the object to retrieve (overrides query)
 
@@ -11,7 +11,7 @@ The base url for all endpoints is
 
 **Returns**
 * A single target in json format with all fields populated
-### /targets
+### /[targets, galleries, contents, files]
 **Query params**
 * `findKey (string)` Key to search database by
 * `findVal` Value corresponding to the given key
