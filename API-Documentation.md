@@ -1,8 +1,9 @@
 # Base url
-The base url for all endpoints is /api/v1
+The base url for all endpoints is
+`/api/v1`
 # GET
-## /target/:id
-### Url params
+### /target/:id
+**Url params**
 * id: the mongodb id of the object to retrieve (overrides query)
 ### Query params
 * id (string): the mongodb id of the object to retrieve (overridden by query)
