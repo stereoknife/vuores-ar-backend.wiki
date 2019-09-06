@@ -8,7 +8,7 @@ The base url for all endpoints is /api/v1
 * id (string): the mongodb id of the object to retrieve (overridden by query)
 ### Returns
 * A single target in json format with all fields populated
-# /targets
+## /targets
 ### Query params
 * findKey (string): Key to search database by
 * findVal (?): Value corresponding to the given key
