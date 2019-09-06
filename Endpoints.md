@@ -19,3 +19,7 @@ The base url for all endpoints is
 
 **Returns**
 * Array of target/s or object with an array as its single element
+## POST
+### /target
+
+TODO
