@@ -16,7 +16,7 @@ GET /targets?findKey=:name&findVal=:Target1&asObject=:true
 ```
 
 ### Body
-```json
+```javascript
 {
   "elements": [
     {
