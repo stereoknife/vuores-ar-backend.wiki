@@ -10,6 +10,5 @@ None
 ### Body
 Name|Type|Required|Example|Description
 ---|---|---|---|---
-findKey|String|No|`findKey=name`
-findVal|?|No|`findVal=Target1`
-asObject|Bool|No|`asObject=true`|Wraps the array in an object before sending it
+name|String|Yes|`"name": "New Target"`
+gallery|Object Id|No|`"gallery": "5d52d495783cb8573a004d73"`
