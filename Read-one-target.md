@@ -1,4 +1,3 @@
-# Read single target
     GET /target/:id
     GET /target?id=:id
 Returns a single target object
