@@ -1,4 +1,4 @@
-    GET /targets?findKey=:findKey&findVal=:findVal&asObject=:asObject
+    GET /targets?findKey=:string&findVal=:string&asObject=:bool
 Returns an array of target objects
 
 ## Parameters
