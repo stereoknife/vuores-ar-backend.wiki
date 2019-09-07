@@ -5,24 +5,22 @@ Returns an array of target objects
 ### Query Parameters
 Name|Type|Required|Example|Description
 ---|---|---|---|---
-findKey|String|No|`findKey=name`
-findVal|?|No|`findVal=Target1`
-asObject|Bool|No|`asObject=true`|Wraps the array in an object before sending it
+name|String|Yes|`"name": "New Target"`|Name of the new target
+gallery|Object Id|No|`"gallery": "5d52d495783cb8573a004d73"`|Id of the gallery to attach to the target
 
 ## Example
 ### Request
-    http://api.[domain]/v1/target?findKey=name&findVal=Target1&asObject=true
+    POST http://api.[domain]/v1/target
 
-### Response
+### Body
 ```json
 {
-  "elements": [
-    {
-      "_id": "5d52d495783cb8573a004d73",
-      "updateTime": "2019-08-13T15:17:38.861+00:00",
-      "name": "Target1",
-      "gallery": {...}
-    }
-  ]
+  "name": "New Target",
+  "gallery": "5d52d495783cb8573a004d73"
 }
+```
+
+### Response
+```
+201
 ```
