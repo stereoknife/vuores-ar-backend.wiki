@@ -18,11 +18,12 @@ GET /targets?findKey=:name&findVal=:Target1&asObject=:true
 ### Body
 ```json
 {
-  elements: [
+  "elements": [
     {
       "_id": "5d52d495783cb8573a004d73",
       "name": "Target1",
-      "updateTime": "2019-08-13T15:17:38.861+00:00" 
+      "updateTime": "2019-08-13T15:17:38.861+00:00",
+      "gallery": {"..."}
     }
   ]
 }
