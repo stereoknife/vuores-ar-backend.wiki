@@ -15,7 +15,7 @@ asObject|Bool|No|`asObject=true`|Wraps the array in an object before sending it
 GET /targets?findKey=:name&findVal=:Target1&asObject=:true
 ```
 
-### Body
+### Response
 ```javascript
 {
   "elements": [
@@ -27,9 +27,4 @@ GET /targets?findKey=:name&findVal=:Target1&asObject=:true
     }
   ]
 }
-```
-
-### Response
-```
-201
 ```
