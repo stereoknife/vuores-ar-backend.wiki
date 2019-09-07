@@ -14,7 +14,7 @@ asObject|Bool|No|`asObject=true`|Wraps the array in an object before sending it
     http://api.[domain]/v1/target?findKey=name&findVal=Target1&asObject=true
 
 ### Response
-    JSON
+```
     {
       "elements": [
         {
@@ -25,3 +25,4 @@ asObject|Bool|No|`asObject=true`|Wraps the array in an object before sending it
         }
       ]
     }
+```
