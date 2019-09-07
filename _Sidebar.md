@@ -1,2 +1,2 @@
 # Targets:
-`GET` Read single target
+`GET` Read one target
