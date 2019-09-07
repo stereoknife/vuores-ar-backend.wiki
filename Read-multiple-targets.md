@@ -2,7 +2,7 @@
 Returns an array of target objects
 
 ## Parameters
-### URI Parameters
+### Query Parameters
 Name|Type|Required|Example|Description
 ---|---|---|---|---
 findKey|String|No|`findKey=name`
